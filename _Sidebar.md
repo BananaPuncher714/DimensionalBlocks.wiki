@@ -1,0 +1,7 @@
+* [Home](https://github.com/BananaPuncher714/DimensionalBlocks/wiki/Home)
+* [Installation](https://github.com/BananaPuncher714/DimensionalBlocks/wiki/Installation)
+* [Getting Started](https://github.com/BananaPuncher714/DimensionalBlocks/wiki/Getting_Started)
+  * [Creating a custom block](https://github.com/BananaPuncher714/DimensionalBlocks/wiki/Creating_a_custom_block)
+  * [DStates](https://github.com/BananaPuncher714/DimensionalBlocks/wiki/DStates)
+  * [DBlockData](https://github.com/BananaPuncher714/DimensionalBlocks/wiki/DBlockData)
+  * [DTileEntities](https://github.com/BananaPuncher714/DimensionalBlocks/wiki/DTileEntities)
