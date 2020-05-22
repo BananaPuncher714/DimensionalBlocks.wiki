@@ -11,6 +11,6 @@ Welcome to DimensionalBlocks! With this library, you can easily create custom bl
 
 ### Useful links:
 - [Javadocs](https://bananapuncher714.github.io/DimensionalBlocks/)
-- [Spigot]()
+- [Spigot](https://www.spigotmc.org/resources/79140/)
 - [Releases](https://github.com/BananaPuncher714/DimensionalBlocks/releases)
 - [Source](https://github.com/BananaPuncher714/DimensionalBlocks)
