@@ -21,5 +21,6 @@ Then, add this to your dependencies:
   <groupId>com.aaaaahhhhhhh.bananapuncher714</groupId>
   <artifactId>DimensionalBlockLibrary</artifactId>
   <version>1.0.8</version>
+  <scope>provided</scope>
 </dependency>
 ```
