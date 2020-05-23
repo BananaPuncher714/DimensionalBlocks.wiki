@@ -14,3 +14,6 @@ Welcome to DimensionalBlocks! With this library, you can easily create custom bl
 - [Spigot](https://www.spigotmc.org/resources/79140/)
 - [Releases](https://github.com/BananaPuncher714/DimensionalBlocks/releases)
 - [Source](https://github.com/BananaPuncher714/DimensionalBlocks)
+
+## Plugins that use DBL
+- [Pumpkin Lamp](https://github.com/BananaPuncher714/PumpkinLamp)
