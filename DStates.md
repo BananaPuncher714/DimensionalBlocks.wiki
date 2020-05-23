@@ -47,5 +47,11 @@ public class CustomBlock extends DBlock {
 ```
 It's a good idea to keep your states somewhere easily accessible.
 
+## Default DStates
+**DBL** provides some commonly used DStates so that you don't have to implement them yourself. They are:
+- `DStateBoolean` - True or false
+- `DStateInteger` - Provides a range of integers
+- `DStateEnum` - Accepts any enum or specific enum values
+
 ## Next
 - [Manipulating DBlockData](https://github.com/BananaPuncher714/DimensionalBlocks/wiki/DblockData)

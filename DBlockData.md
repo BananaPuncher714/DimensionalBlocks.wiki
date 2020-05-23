@@ -34,9 +34,8 @@ public class CustomBlock extends DBlock {
     public InteractionResult interact( DBlockData data, Location location, HumanEntity entity,
             boolean mainhand, CollisionResultBlock ray ) {
         if ( mainhand ) {
-            // Get the current state and reverse it
-            boolean isActivated = data.get( ACTIVATED );
-            data.set( ACTIVATED, !isActivated );
+            // Get the current state and update it to the next value
+            data.increment( ACTIVATED );
 
             // Update our block at the location
             update( data, location );
