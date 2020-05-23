@@ -12,13 +12,22 @@ public class CustomBlock extends DBlock {
     }
   
     @Override
+    public BlockData getClientBlock( DBlockData data ) {
+        BlockData craftData;
+        if ( data.get( ACTIVATED ) ) {
+            craftData = Material.POLISHED_ANDESITE.createBlockData();
+        } else {
+            craftData = Material.STONE.createBlockData();
+        }
+        
+        return craftData;
+    }
+
+    @Override
     public void onRegister() {
         DBlockData defData = getDefaultBlockData();
         defData.set( ACTIVATED, false );
         defData.setAsDefault();
-
-        defData.set( ACTIVATED, true );
-        defData.setClientBlock( Material.POLISHED_ANDESITE.createBlockData() );
     }
 
     @Override
@@ -43,7 +52,7 @@ public class CustomBlock extends DBlock {
     }
 }
 ```
-As you can see, inside our `onRegister` method, we get the default state, and set activated to false, then set that as default. Next, we modify it and set the client block for the activated state to be polished andesite. Then, we override the `interact` method, which gets called whenever a player right clicks a block. Doing so will toggle the activated state, and after setting the new state, we update the `DBlockData` at the given location so that the changes are saved.
+As you can see, inside our `onRegister` method, we set the default state to be non-activated. Next, inside our `getClientBlock` method, we determine which block data that the client sees our block as, for each state. Then, we override the `interact` method, which gets called whenever a player right clicks a block. Doing so will toggle the activated state, and after setting the new state, we update the `DBlockData` at the given location so that the changes are saved.
 
 This example creates a block that switches between stone and polished andesite upon right click.
 

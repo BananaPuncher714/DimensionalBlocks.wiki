@@ -20,7 +20,7 @@ Then, add this to your dependencies:
 <dependency>
   <groupId>com.aaaaahhhhhhh.bananapuncher714</groupId>
   <artifactId>DimensionalBlockLibrary</artifactId>
-  <version>1.0.8</version>
+  <version>1.1.3</version>
   <scope>provided</scope>
 </dependency>
 ```

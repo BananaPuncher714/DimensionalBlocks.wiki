@@ -26,7 +26,7 @@ public class TileEntityIntegerCounter extends DTileEntity {
     }
 }
 ```
-The only methods that you'll need to implement are `save` and `load`. These are responsible for saving and loading your data when your block gets un/loaded. You can use `NBTEditor` to manipulate the compound.
+The only methods that you'll need to implement are `save` and `load`. These are responsible for saving and loading your data when your block gets un/loaded. You can use `NBTEditor` to manipulate the compound. You can fetch the corresponding `DBlockData` and Location with provided methods.
 
 ## Registering your DTileEntity
 Adding your tile entity is a bit different than adding a new `DState`. You will need to register it alongside with your custom block, along with a custom identifier.
@@ -50,6 +50,9 @@ public class CustomBlock extends DBlock {
 
     public CustomBlock() { ... }
   
+    @Override
+    public BlockData getClientBlock( DBlockData data ) { ... }
+
     @Override
     public void onRegister() { ... }
 
