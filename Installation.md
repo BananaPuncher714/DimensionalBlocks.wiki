@@ -1,5 +1,5 @@
 ## For server owners
-Download the latest version from the releases page, or from spigot, and restart your server. Note that it is **NOT** safe to reload your server in any circumstances once you have DimensionalBlocks loaded. Doing so could cause out of sync data, and blocks not properly interacting with each other.
+Download the latest version from the releases page, or from spigot, and restart your server. Note that it is **NOT** recommended to reload your server in any circumstances once you have DimensionalBlocks loaded. Doing so could cause out of sync data, and blocks not properly interacting with each other.
 
 ## For plugin developers
 ### Github Packages
@@ -20,7 +20,7 @@ Then, add this to your dependencies:
 <dependency>
   <groupId>com.aaaaahhhhhhh.bananapuncher714</groupId>
   <artifactId>DimensionalBlockLibrary</artifactId>
-  <version>1.1.8</version>
+  <version>1.1.9</version>
   <scope>provided</scope>
 </dependency>
 ```
